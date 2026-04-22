@@ -1,0 +1,4 @@
+2026-04-22 22:22:05,078 - INFO - Order request: BTCUSDT, BUY, MARKET, 0.001, None
+2026-04-22 22:22:06,627 - ERROR - Error: APIError(code=-2014): API-key format invalid.
+2026-04-22 22:24:10,155 - INFO - Order request: BTCUSDT, SELL, LIMIT, 0.001, 60000.0
+2026-04-22 22:24:10,911 - ERROR - Error: APIError(code=-2014): API-key format invalid.
